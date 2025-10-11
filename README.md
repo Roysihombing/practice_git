@@ -5,7 +5,7 @@ Isinya kemungkinan random — yang penting bisa ngerti alur commit, push, dan up
 
 ---
 <p align="center">
-  <img src="dibimbing.jpg" alt="Dibimbing" width="300">
+  <img src="dibimbing.jpg">
 </p>
 
 <p align="center">
