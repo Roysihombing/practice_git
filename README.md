@@ -5,7 +5,9 @@ Isinya kemungkinan random — yang penting bisa ngerti alur commit, push, dan up
 
 ---
 
-![Spider-Man](https://upload.wikimedia.org/wikipedia/en/0/0c/Spiderman50.jpg)
+<p align="center">
+  <img src="https://upload.wikimedia.org/wikipedia/en/0/0c/Spiderman50.jpg" alt="Spider-Man" width="300">
+</p>
 
 ---
 
