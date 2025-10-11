@@ -1,2 +1,7 @@
 Naruto VS Sasuke
 Naruto Win
+
+List of ML Model
+- Linear Regression
+- Random Forest
+- XGboost
