@@ -12,5 +12,4 @@ Isinya kemungkinan random — yang penting bisa ngerti alur commit, push, dan up
 ---
 
 ## Catatan
-Masih tahap belajar, jadi kalau isinya berantakan ya wajar 😄  
-Nanti kalau udah paham alurnya, baru mulai bikin proyek beneran.
+Masih tahap belajar, jadi kalau isinya berantakan ya wajar
