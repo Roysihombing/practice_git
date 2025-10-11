@@ -9,7 +9,6 @@ Isinya kemungkinan random — yang penting bisa ngerti alur commit, push, dan up
   <img src="https://raw.githubusercontent.com/RoySihombing/practice_git/main/spiderman.png" alt="Spider-Man" width="300">
 </p>
 
-
 ---
 
 ## Catatan
