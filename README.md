@@ -6,14 +6,11 @@ Isinya kemungkinan random — yang penting bisa ngerti alur commit, push, dan up
 ---
 
 <p align="center">
-  <img src="https://cdn.pixabay.com/photo/2013/07/13/11/33/spiderman-158210_1280.png" alt="Spider-Man Cartoon" width="300">
+  <img src="https://cdn.pixabay.com/photo/2013/07/13/11/33/spiderman-158210_1280.png" alt="Spider-Man" width="250">
 </p>
-
 
 ---
 
 ## Catatan
 Masih tahap belajar, jadi kalau isinya berantakan ya wajar 😄  
 Nanti kalau udah paham alurnya, baru mulai bikin proyek beneran.
-
----
