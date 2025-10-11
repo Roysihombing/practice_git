@@ -4,4 +4,7 @@ Naruto Win
 List of ML Model
 - Linear Regression
 - Random Forest
-- XGboost-
+- XGboost
+- Lassso Regression
+- SVM
+- LRG
