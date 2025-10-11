@@ -5,3 +5,5 @@ List of ML Model
 - Linear Regression
 - Random Forest
 - XGboost
+- Lassso Regression
+- SVM
